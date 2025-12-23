@@ -1,0 +1,11 @@
+{
+  "name": "Snyum",
+  "available_spots": 5,
+  "members": [
+    {
+      "name": "John Doe",
+      "email": "johndoe@mail.com",
+      "status": "Active"
+    }
+  ]
+}
